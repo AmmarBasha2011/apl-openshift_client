@@ -1,20 +1,20 @@
 {
-  "name": "openshift_client",
-  "package": "openshift-client",
-  "version": "1.0.0",
-  "title": "مكتبة openshift_client — مكتبة openshift_client للغة APL للغة APL",
-  "description": "مكتبة openshift_client للغة APL. كلمات عربية للغة APL تلف حزمة openshift_client.",
-  "entry": "openshift_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openshift-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openshift_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openshift_client"
+ "name": "openshift_client",
+ "package": "openshift-client",
+ "version": "1.0.0",
+ "title": "مكتبة openshift_client للغة APL",
+ "description": "مكتبة openshift_client للغة APL. كلمات عربية للغة APL تلف حزمة openshift_client.",
+ "entry": "openshift_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openshift-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openshift_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openshift_client"
 }
